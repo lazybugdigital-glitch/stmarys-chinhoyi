@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>St. Mary's Preparatory &amp; Junior School, Chinhoyi</title>
+  <meta name="description" content="A primary school in Chinhoyi offering ECD and Grade 1-7 education in a faith-based, disciplined environment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --navy:#001244; --gold:#f7b101; --paper:#f8fafc; --ink:#16213a; --muted:#64748b; }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth; scroll-padding-top:84px }
+    body { margin:0; background:var(--paper); color:#334155; font-family:"Plus Jakarta Sans",system-ui,sans-serif }
+    a { color:inherit; text-decoration:none }
+    .wrap { max-width:1120px; margin:auto; padding-inline:24px }
+    .nav { position:sticky; top:0; z-index:20; background:#fff; border-bottom:1px solid #e2e8f0 }
+    .nav-inner { height:76px; display:flex; align-items:center; justify-content:space-between; gap:20px }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--navy); font-weight:800; line-height:1.1 }
+    .crest { width:52px; height:52px; display:grid; place-items:center; border-radius:50%; background:var(--navy); color:var(--gold); border:3px solid var(--gold); font-family:Georgia,serif; font-size:23px }
+    .brand small { display:block; margin-top:4px; color:#64748b; font-size:11px; font-weight:600 }
+    nav { display:flex; align-items:center; gap:24px; font-size:14px; font-weight:600 }
+    nav a:hover { color:#8a6300 }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; border:0; border-radius:8px; padding:12px 18px; background:var(--gold); color:var(--navy); font-weight:800; cursor:pointer }
+    .button.outline { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.75) }
+    .menu { display:none; width:42px; height:42px; border:0; background:transparent; font-size:26px; color:var(--navy) }
+    .hero { background:linear-gradient(90deg,rgba(0,18,68,.94),rgba(0,18,68,.68)),radial-gradient(circle at 80% 20%,#3d5690 0,#001244 55%); color:#fff }
+    .hero-inner { min-height:570px; display:grid; grid-template-columns:minmax(0,1fr) 280px; align-items:center; gap:50px; padding-block:72px }
+    .eyebrow { display:inline-block; border:1px solid var(--gold); border-radius:999px; padding:8px 12px; color:var(--gold); font-size:12px; font-weight:800 }
+    h1 { max-width:760px; margin:20px 0 18px; font-size:52px; line-height:1.08; letter-spacing:-1.8px }
+    .hero p { max-width:720px; font-size:18px; line-height:1.7; color:#dbe4f2 }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px }
+    .hero-crest { width:260px; height:260px; margin:auto; border-radius:28px; background:#fff; color:var(--navy); display:grid; place-items:center; text-align:center; box-shadow:0 20px 60px rgba(0,0,0,.22) }
+    .hero-crest .crest { width:145px; height:145px; border-width:6px; font-size:66px }
+    .hero-crest b { display:block; margin-top:-28px; color:var(--navy); font-size:14px }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; padding-block:28px }
+    .card { background:#fff; border-top:4px solid var(--gold); border-radius:12px; padding:20px; box-shadow:0 8px 24px rgba(15,23,42,.06) }
+    .card h3 { margin:0 0 8px; color:var(--navy) }
+    section { scroll-margin-top:84px }
+    .section { padding-block:70px }
+    .kicker { color:#805b00; font-size:14px; font-weight:800 }
+    h2 { margin:8px 0 20px; color:var(--navy); font-size:36px; line-height:1.2 }
+    .feature-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px }
+    .feature { border-left:4px solid var(--navy); padding-left:18px }
+    .feature h3 { color:var(--navy); margin:0 0 8px }
+    .feature p { line-height:1.7 }
+    .admission-grid { display:grid; grid-template-columns:2fr 1fr; gap:28px; align-items:start }
+    .tabs { display:flex; gap:8px; margin-bottom:16px }
+    .tabs button { border:0; border-radius:8px; background:#e2e8f0; color:#334155; min-height:42px }
+    .tabs button.active { background:var(--navy); color:#fff }
+    .steps { margin:0; padding:0; list-style:none; display:grid; gap:12px }
+    .steps li { background:#fff; border-radius:12px; padding:18px; box-shadow:0 5px 18px rgba(15,23,42,.05) }
+    .steps b { color:var(--navy) }
+    .fee { background:var(--navy); color:#fff; border-radius:18px; padding:28px }
+    .fee h3 { margin:0; font-size:21px }
+    .fee dl { margin:18px 0; }
+    .fee dl div { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid rgba(255,255,255,.15); padding:12px 0 }
+    .fee dl div:last-child { border:0 }
+    .fee dd { margin:0; font-weight:800 }
+    .testimonial-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px }
+    blockquote { margin:0; color:#334155; font-size:18px; line-height:1.7 }
+    .stars { color:var(--gold); letter-spacing:3px; margin-bottom:10px }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px }
+    form { background:#fff; border-radius:18px; padding:24px; box-shadow:0 10px 30px rgba(15,23,42,.08) }
+    label { display:block; margin-bottom:14px; color:var(--navy); font-weight:700 }
+    input, select { width:100%; height:48px; margin-top:7px; border:1px solid #cbd5e1; border-radius:8px; padding:10px 12px; background:#fff; color:#0f172a; font:inherit }
+    .error { min-height:20px; color:#b91c1c }
+    .success { margin-top:14px; border-radius:10px; background:#fffbeb; padding:14px }
+    footer { background:var(--navy); color:#dbe4f2; padding:38px 0 }
+    .footer-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px }
+    footer strong { color:#fff }
+    .footer-links { display:flex; flex-wrap:wrap; gap:14px }
+    [hidden] { display:none !important }
+    @media(max-width:900px) {
+      nav { display:none; position:absolute; left:0; right:0; top:76px; flex-direction:column; align-items:flex-start; background:#fff; padding:20px 24px; border-bottom:1px solid #e2e8f0 }
+      nav.open { display:flex }
+      .menu { display:block }
+      .hero-inner { grid-template-columns:1fr; min-height:auto }
+      .hero-crest { display:none }
+      h1 { font-size:42px }
+      .cards, .feature-grid { grid-template-columns:1fr }
+      .admission-grid, .testimonial-grid, .contact-grid, .footer-grid { grid-template-columns:1fr }
+    }
+    @media(max-width:560px) {
+      .wrap { padding-inline:16px }
+      .nav-inner { height:68px }
+      nav { top:68px }
+      .brand small { display:none }
+      .nav-cta { display:none }
+      h1 { font-size:34px }
+      .hero-inner { padding-block:48px }
+      .hero p { font-size:16px }
+      .actions .button { width:100% }
+      h2 { font-size:30px }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="crest">SM</span><span>St. Mary's<small>Preparatory &amp; Junior School</small></span></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#academics">Academics</a><a href="#admissions">Admissions &amp; Fees</a><a href="#terms">Term Dates</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="button nav-cta" href="#contact">Apply for 2027</a>
+      <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <span class="eyebrow">Admissions Open for 2027 Intake (ECD A - Grade 7)</span>
+          <h1>Where Chinhoyi's Young Minds Grow in Faith, Discipline &amp; Excellence.</h1>
+          <p>A supportive primary school in Chinhoyi combining strong ZIMSEC academic foundations, modern computer literacy, and vibrant sports programs in a safe campus environment.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Apply for 2027 Intake</a>
+            <a class="button outline" href="#fees">View Term Fees (USD)</a>
+          </div>
+          <p style="margin-top:24px;color:#f7b101;font-size:14px">Nurturing Minds, Building Character · Chinhoyi, Zimbabwe</p>
+        </div>
+        <div class="hero-crest"><div><div class="crest">SM</div><b>Growth in Faith<br>Discipline &amp; Excellence</b></div></div>
+      </div>
+    </section>
+
+    <div id="terms" class="wrap cards">
+      <article class="card"><h3>Term 1 Opening</h3><p>Tuesday, 12 January 2027 · Gates open at 7:15 AM</p></article>
+      <article class="card"><h3>2027 Admissions</h3><p>Now interviewing for ECD A, ECD B &amp; Grades 1-6</p></article>
+      <article class="card"><h3>Parent Help Desk</h3><p>Mon-Fri, 7:30 AM-4:30 PM · Instant WhatsApp support</p></article>
+    </div>
+
+    <section id="about" class="section wrap">
+      <div class="kicker">Our Approach</div>
+      <h2>A balanced education built for tomorrow.</h2>
+      <div id="academics" class="feature-grid">
+        <article class="feature"><h3>Strong Academic Results</h3><p>Small class sizes (max 25 learners) ensure every child receives individual attention in Mathematics, English, Science, and Shona.</p></article>
+        <article class="feature"><h3>Digital &amp; Practical Skills</h3><p>Weekly hands-on lessons in our ICT lab, library reading hours, and public speaking build confidence early.</p></article>
+        <article class="feature"><h3>Sports &amp; Character</h3><p>Athletics, soccer, netball, chess, and choir teach teamwork, leadership, and respect.</p></article>
+      </div>
+    </section>
+
+    <section id="admissions" class="section wrap">
+      <div class="kicker">Transparent Information</div>
+      <h2>Simple 3-Step Enrollment</h2>
+      <div class="admission-grid">
+        <div>
+          <div class="tabs"><button class="button active" data-tab="steps">Admissions steps</button><button class="button" data-tab="faq">FAQ</button></div>
+          <ol id="steps" class="steps">
+            <li><b>Submit Inquiry or Visit Campus.</b> Book a guided tour with our Headmaster or pick up an application form at the front office.</li>
+            <li><b>Assessment &amp; Interview.</b> A friendly, age-appropriate placement check and parent meeting.</li>
+            <li><b>Confirm Your Place.</b> Submit birth certificate copy, previous school report, and secure your seat with the registration deposit.</li>
+          </ol>
+          <div id="faq" hidden>
+            <details class="card"><summary><b>Which grades can apply for 2027?</b></summary><p>We are interviewing for ECD A, ECD B and Grades 1-6.</p></details>
+            <details class="card"><summary><b>What documents do I need?</b></summary><p>A birth certificate copy and the previous school report.</p></details>
+            <details class="card"><summary><b>How big are classes?</b></summary><p>A maximum of 25 learners.</p></details>
+            <details class="card"><summary><b>When can we tour the campus?</b></summary><p>Monday to Friday, 8:00 AM to 3:00 PM.</p></details>
+          </div>
+        </div>
+        <aside id="fees" class="fee">
+          <h3>Fee Summary (USD per Term)</h3>
+          <dl>
+            <div><dt>ECD A &amp; B</dt><dd>$180 / term</dd></div>
+            <div><dt>Grades 1-3</dt><dd>$220 / term</dd></div>
+            <div><dt>Grades 4-7</dt><dd>$250 / term</dd></div>
+            <div><dt>Registration &amp; Levy</dt><dd>$40</dd></div>
+          </dl>
+          <a class="button wa" style="width:100%" data-msg="Hello Admissions, I would like to ask about 2027 enrolment.">Message Admissions on WhatsApp</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <h2>What Local Parents Say</h2>
+      <div class="testimonial-grid">
+        <figure class="card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>"Since moving our two children here, their reading confidence and discipline have transformed. The teachers genuinely know every child by name."</blockquote><figcaption><b>Mrs. R. Chigumba</b>, Parent (Chinhoyi) · Sample quote</figcaption></figure>
+        <figure class="card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>"Having clear term calendars, transparent USD fees, and responsive communication from the office makes life so much easier for working parents."</blockquote><figcaption><b>Mr. T. Moyo</b>, Parent (Mapako) · Sample quote</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap contact-grid">
+      <div>
+        <div class="kicker">Visit Our Campus &amp; Book a Tour</div>
+        <h2>Come see our classrooms in action.</h2>
+        <p>Located along Magamba Way, Chinhoyi, Mashonaland West. Campus tours run Monday to Friday from 8:00 AM to 3:00 PM.</p>
+        <a class="button wa" style="margin-top:16px" data-msg="Hello Bursar, I have a question about fees.">Chat with Bursar on WhatsApp</a>
+      </div>
+      <form id="form">
+        <label>Parent Full Name<input name="n" required autocomplete="name"></label>
+        <label>Phone / WhatsApp Number<input name="p" type="tel" required pattern="[0-9+ ]{9,16}" title="Enter 9 to 16 digits"></label>
+        <label>Child's Grade Applying For<select name="g" required><option value="">Choose a grade</option><option>ECD A</option><option>ECD B</option><option>Grade 1-3</option><option>Grade 4-7</option></select></label>
+        <label>Preferred Tour Date<input name="d" type="date" required></label>
+        <div id="err" class="error" role="alert"></div>
+        <button class="button" type="submit" style="width:100%">Request School Tour</button>
+        <div id="done" class="success" hidden><p>Your request is ready. Send it on WhatsApp to finish.</p><a id="send" class="button" target="_blank" rel="noopener" style="width:100%">Send request on WhatsApp</a></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div><strong>St. Mary's Preparatory &amp; Junior School (Chinhoyi)</strong><br>Chinhoyi, Zimbabwe</div>
+      <div>Office Phone: <span id="ph">+263787761793</span><br>Email: info@stmaryschinhoyi.example</div>
+      <div class="footer-links"><a href="#about">About</a><a href="#academics">Academics</a><a href="#admissions">Admissions</a><a href="#terms">Term Dates</a><a href="#contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP = '263787761793';
+    const wa = message => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(message);
+    document.querySelectorAll('.wa').forEach(a => { a.href = wa(a.dataset.msg); a.target = '_blank'; a.rel = 'noopener'; });
+    const nav = document.getElementById('nav');
+    const menu = document.getElementById('menu');
+    menu.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', String(open));
+    });
+    nav.addEventListener('click', () => nav.classList.remove('open'));
+    document.querySelectorAll('[data-tab]').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('active', b === button));
+      document.getElementById('steps').hidden = button.dataset.tab !== 'steps';
+      document.getElementById('faq').hidden = button.dataset.tab !== 'faq';
+    }));
+    const form = document.getElementById('form');
+    const err = document.getElementById('err');
+    const done = document.getElementById('done');
+    const now = new Date();
+    form.d.min = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0,10);
+    form.addEventListener('input', () => { done.hidden = true; err.textContent = ''; });
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const day = new Date(form.d.value + 'T12:00').getDay();
+      if (day === 0 || day === 6) { err.textContent = 'Tours run Monday to Friday. Choose a weekday.'; return; }
+      document.getElementById('send').href = wa(`School tour request\nParent: ${form.n.value}\nPhone: ${form.p.value}\nGrade: ${form.g.value}\nDate: ${form.d.value}`);
+      done.hidden = false;
+    });
+  </script>
+</body>
+</html>
